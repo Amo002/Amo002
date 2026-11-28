@@ -106,13 +106,7 @@ A fully self-hosted remote desktop built with .NET 10 and React. It has live scr
   <img src="https://streak-stats.demolab.com/?user=Amo002&theme=radical&hide_border=true&background=0d1117&ring=a78bfa&fire=c4b5fd&currStreakLabel=a78bfa" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Amo002&bg_color=0d1117&color=c4b5fd&line=a78bfa&point=ffffff&area=true&hide_border=true" width="100%" />
-</p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Amo002&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1" />
-</p>
 
 <!-- ===================== SPEAKING ===================== -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
