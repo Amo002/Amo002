@@ -19,27 +19,9 @@
 <!-- ===================== ABOUT ===================== -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<h2 align="center">About Me</h2>
-
-```php
-<?php
-
-namespace Amman\Jordan;
-
-class MohamadAlberqdar extends SeniorSoftwareEngineer
-{
-    public string $company   = 'Foodics';
-    public string $focus     = 'ERP & financial systems for restaurants across MENA';
-    public array  $builds    = ['Accounting Ledgers', 'Payment Gateways', 'Wallets', 'ERPs'];
-    public array  $stack     = ['Laravel', 'Flutter', '.NET', 'React', 'Redis', 'Docker'];
-    public array  $sideQuest = ['Co-Founder @ HUBOT', 'AI Trainer @ Crown Prince Foundation & IEEE'];
-
-    public function philosophy(): string
-    {
-        return 'Balances are derived from postings, never stored.';
-    }
-}
-```
+<p align="center">
+  <img src="./assets/about.svg" width="100%" alt="About Mohamad"/>
+</p>
 
 <!-- ===================== EXPERIENCE ===================== -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
