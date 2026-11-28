@@ -5,26 +5,26 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Senior+Software+Engineer+%40+Foodics;Double-entry+ledgers+%C2%B7+Payment+gateways+%C2%B7+ERP;Laravel+%C2%B7+Flutter+%C2%B7+.NET+%C2%B7+React;Co-Founder+%40+HUBOT+%C2%B7+AI+Trainer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=F87171&center=true&vCenter=true&width=700&lines=Senior+Software+Engineer+%40+Foodics;Double-entry+ledgers+%C2%B7+Payment+gateways+%C2%B7+ERP;Laravel+%C2%B7+Flutter+%C2%B7+.NET+%C2%B7+React;Co-Founder+%40+HUBOT+%C2%B7+AI+Trainer" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://redamo.work/"><img src="https://img.shields.io/badge/Portfolio-redamo.work-7c3aed?style=for-the-badge&labelColor=1e1b4b" /></a>
-  <a href="https://www.linkedin.com/in/amo002/"><img src="https://img.shields.io/badge/LinkedIn-amo002-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e1b4b" /></a>
-  <a href="mailto:amo.alberqdar@gmail.com"><img src="https://img.shields.io/badge/Email-amo.alberqdar-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e1b4b" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Amo002&label=Profile%20Views&color=a78bfa&style=for-the-badge" />
+  <a href="https://redamo.work/"><img src="https://img.shields.io/badge/Portfolio-redamo.work-dc2626?style=for-the-badge&labelColor=2a0a0a" /></a>
+  <a href="https://www.linkedin.com/in/amo002/"><img src="https://img.shields.io/badge/LinkedIn-amo002-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2a0a0a" /></a>
+  <a href="mailto:amo.alberqdar@gmail.com"><img src="https://img.shields.io/badge/Email-amo.alberqdar-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=2a0a0a" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Amo002&label=Profile%20Views&color=F87171&style=for-the-badge" />
 </p>
 
 <!-- ===================== ABOUT ===================== -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="./assets/divider.svg" width="100%">
 
 <p align="center">
   <img src="./assets/about.svg" width="100%" alt="About Mohamad"/>
 </p>
 
 <!-- ===================== EXPERIENCE ===================== -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="./assets/divider.svg" width="100%">
 
 <h2 align="center">What I've Built</h2>
 
@@ -60,7 +60,7 @@ A fully self-hosted remote desktop built with .NET 10 and React. It has live scr
 </table>
 
 <!-- ===================== TECH STACK ===================== -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="./assets/divider.svg" width="100%">
 
 <h2 align="center">Tech Stack</h2>
 
@@ -75,23 +75,23 @@ A fully self-hosted remote desktop built with .NET 10 and React. It has live scr
 </p>
 
 <!-- ===================== STATS ===================== -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="./assets/divider.svg" width="100%">
 
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Amo002&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=c4b5fd&text_color=ffffff&count_private=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amo002&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=ffffff" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Amo002&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=F87171&icon_color=fca5a5&text_color=ffffff&count_private=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amo002&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=F87171&text_color=ffffff" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Amo002&theme=radical&hide_border=true&background=0d1117&ring=a78bfa&fire=c4b5fd&currStreakLabel=a78bfa" />
+  <img src="https://streak-stats.demolab.com/?user=Amo002&theme=radical&hide_border=true&background=0d1117&ring=F87171&fire=fca5a5&currStreakLabel=F87171" />
 </p>
 
 
 
 <!-- ===================== SPEAKING ===================== -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="./assets/divider.svg" width="100%">
 
 <h2 align="center">Workshops & Speaking</h2>
 
@@ -104,7 +104,7 @@ A fully self-hosted remote desktop built with .NET 10 and React. It has live scr
 | Arduino & Robotics Course | HUBOT | Sep 2024 |
 
 <!-- ===================== SNAKE ===================== -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="./assets/divider.svg" width="100%">
 
 <p align="center">
   <picture>
