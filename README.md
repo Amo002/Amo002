@@ -108,8 +108,8 @@ A fully self-hosted remote desktop built with .NET 10 and React. It has live scr
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amo002/Amo002/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Amo002/Amo002/output/github-snake.svg" alt="snake animation" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amo002/Amo002/output/github-snake-dark.svg?theme=red" />
+    <img src="https://raw.githubusercontent.com/Amo002/Amo002/output/github-snake.svg?theme=red" alt="snake animation" />
   </picture>
 </p>
 
