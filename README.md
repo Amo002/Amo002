@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Mohamad Alberqdar"/>
+  <img src="./assets/header-red.svg" width="100%" alt="Mohamad Alberqdar"/>
 </p>
 
 <p align="center">
@@ -17,14 +17,14 @@
 </p>
 
 <!-- ===================== ABOUT ===================== -->
-<img src="./assets/divider.svg" width="100%">
+<img src="./assets/divider-red.svg" width="100%">
 
 <p align="center">
-  <img src="./assets/about.svg" width="100%" alt="About Mohamad"/>
+  <img src="./assets/about-red.svg" width="100%" alt="About Mohamad"/>
 </p>
 
 <!-- ===================== EXPERIENCE ===================== -->
-<img src="./assets/divider.svg" width="100%">
+<img src="./assets/divider-red.svg" width="100%">
 
 <h2 align="center">What I've Built</h2>
 
@@ -60,7 +60,7 @@ A fully self-hosted remote desktop built with .NET 10 and React. It has live scr
 </table>
 
 <!-- ===================== TECH STACK ===================== -->
-<img src="./assets/divider.svg" width="100%">
+<img src="./assets/divider-red.svg" width="100%">
 
 <h2 align="center">Tech Stack</h2>
 
@@ -75,7 +75,7 @@ A fully self-hosted remote desktop built with .NET 10 and React. It has live scr
 </p>
 
 <!-- ===================== STATS ===================== -->
-<img src="./assets/divider.svg" width="100%">
+<img src="./assets/divider-red.svg" width="100%">
 
 <h2 align="center">GitHub Stats</h2>
 
@@ -91,7 +91,7 @@ A fully self-hosted remote desktop built with .NET 10 and React. It has live scr
 
 
 <!-- ===================== SPEAKING ===================== -->
-<img src="./assets/divider.svg" width="100%">
+<img src="./assets/divider-red.svg" width="100%">
 
 <h2 align="center">Workshops & Speaking</h2>
 
@@ -104,7 +104,7 @@ A fully self-hosted remote desktop built with .NET 10 and React. It has live scr
 | Arduino & Robotics Course | HUBOT | Sep 2024 |
 
 <!-- ===================== SNAKE ===================== -->
-<img src="./assets/divider.svg" width="100%">
+<img src="./assets/divider-red.svg" width="100%">
 
 <p align="center">
   <picture>
@@ -115,5 +115,5 @@ A fully self-hosted remote desktop built with .NET 10 and React. It has live scr
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="./assets/footer.svg" width="100%"/>
+  <img src="./assets/footer-red.svg" width="100%"/>
 </p>
