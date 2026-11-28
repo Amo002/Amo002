@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Mohamad%20Alberqdar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Software%20Engineer%20%C2%B7%20Backend%2C%20Payments%20%26%20ERP%20Systems&descAlignY=58&descSize=18" width="100%"/>
+  <img src="./assets/header.svg" width="100%" alt="Mohamad Alberqdar"/>
 </p>
 
 <p align="center">
@@ -139,5 +139,5 @@ A fully self-hosted remote desktop built with .NET 10 and React. It has live scr
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+  <img src="./assets/footer.svg" width="100%"/>
 </p>
